@@ -492,7 +492,7 @@ Position : Senior DevOps Engineer
 12. How do you handle secrets securely across multiple environments?
 
 
-# Infosys – DevOps Engineer Interview Questions
+# Infosys – DevOps Engineer 
 1. What are your day-to-day activities in your current project?
 2. How do you reduce Docker image size?
 3. What is HPA in Kubernetes, and how do you implement it?
@@ -513,3 +513,13 @@ Position : Senior DevOps Engineer
 18. How is monitoring data collected by Prometheus?
 19. What alerts have you configured in Grafana?
 20. Do you have experience with Python scripting?
+
+# Oxcytech – DevOps Engineer 
+1. What happens when two engineers execute `terraform apply` simultaneously?
+2. How do you troubleshoot unexpected resource deletions or creations during concurrent Terraform execution?
+3. Your Docker images are 2–3 GB, builds are slow, and images have security vulnerabilities. How would you optimize them?
+4. What is a multi-stage Docker build?
+5. What are the real benefits of multi-stage builds?
+6. All servers are healthy, CPU and memory are normal, but users cannot access the website. How would you troubleshoot?
+7. Your AWS bill suddenly increases from ₹2 lakh to ₹5 lakh. How would you investigate?
+8. Jenkins pipeline and deployment are successful, but the application is broken. How would you identify the root cause?
