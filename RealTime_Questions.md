@@ -21,9 +21,9 @@
 5. How do you prevent cascading failures from a failing downstream API?
 6. How do you stop recurring incidents through SRE practices?
 
-# DevOps Interview Questions
+# DevOps Questions
 
-> GitHub-ready Markdown transcription of the 21-page illustrated PDF, **Devops_Basic_Interview_questions.pdf**.
+
 > The original is image-based; OCR may contain errors, particularly in code snippets, commands, and tables. Verify commands before running them.
 
 ## Table of Contents
@@ -114,7 +114,7 @@ Lom
 - Meets business needs faster and ques betler ustomer satisfaction [A Increased customer sabrsfaction  
 
 
-[Back to top](#devops-interview-questions)
+[Back to top](#devops-questions)
 
 ---
 
@@ -231,7 +231,7 @@ Monlirng system rescurres (CPU, memory, disk)
 Kilbng stuck processes during deployments  
 
 
-[Back to top](#devops-interview-questions)
+[Back to top](#devops-questions)
 
 ---
 
@@ -321,7 +321,7 @@ o Autions (UCD) @ Sewwrity lependciet]  o Lise pull requests for team collaoorai
 
 t | tompanies and open source proets |  
 
-[Back to top](#devops-interview-questions)
+[Back to top](#devops-questions)
 
 ---
 
@@ -397,7 +397,7 @@ Mutoated. testing 1s a key part of CLAD
 Push Code Buld & Test Budd Image Deploy to KBs ® Know how to trubleschoot pipeline fuilares  
 
 
-[Back to top](#devops-interview-questions)
+[Back to top](#devops-questions)
 
 ---
 
@@ -546,7 +546,7 @@ Bes br Enterprise oud Prog | Gitta users | Guuck Se . die buds Lo save me
 ! ® Reg ean od bulds to save ask poe  
 
 
-[Back to top](#devops-interview-questions)
+[Back to top](#devops-questions)
 
 ---
 
@@ -667,7 +667,7 @@ using posi or ty-caton
 - keep the opeune modus and rausable  
 
 
-[Back to top](#devops-interview-questions)
+[Back to top](#devops-questions)
 
 ---
 
@@ -833,7 +833,7 @@ Running multiie versions of an appueazon
 - Depoyng applications lo oud patizrms AWS, olf Azam  
 
 
-[Back to top](#devops-interview-questions)
+[Back to top](#devops-questions)
 
 ---
 
@@ -1102,7 +1102,7 @@ o Beltar resource utiizatin
 - Works on mull cloud provers  
 
 
-[Back to top](#devops-interview-questions)
+[Back to top](#devops-questions)
 
 ---
 
@@ -1279,7 +1279,7 @@ Kuheri] ntfs Ji u ” hms 3 =o
 | kupert) wwilow arc depleymenz- ny atk» rmiback wubeell get poas your applcaiions  
 
 
-[Back to top](#devops-interview-questions)
+[Back to top](#devops-questions)
 
 ---
 
@@ -1405,7 +1405,7 @@ Tag rescauces foo better management
 - Reqularly review and ean wssed resourzes.  
 
 
-[Back to top](#devops-interview-questions)
+[Back to top](#devops-questions)
 
 ---
 
@@ -1489,7 +1489,7 @@ o Use modes for reusabliy
 @ Regularly cleon up wused resources.  
 
 
-[Back to top](#devops-interview-questions)
+[Back to top](#devops-questions)
 
 ---
 
@@ -1644,7 +1644,7 @@ se varabls for erroomert-ecii. configuration,
 Test playpocks tn dev/ staging before production  
 Regularty update Ansible ond roles  
 
-[Back to top](#devops-interview-questions)
+[Back to top](#devops-questions)
 
 ---
 
@@ -1745,7 +1745,7 @@ Monto wfrastrusture applicctions and business metrics
 Regular review and tune alerts to reduce nose  
 Enswre hugh avadonilty for montormg and loggrg slack  
 
-[Back to top](#devops-interview-questions)
+[Back to top](#devops-questions)
 
 ---
 
@@ -1843,7 +1843,7 @@ Mont and fog nerwark traff
 Gare and wraiype netwent puckens  
 
 
-[Back to top](#devops-interview-questions)
+[Back to top](#devops-questions)
 
 ---
 
@@ -1985,7 +1985,7 @@ proteczion depencencies
 
 stardaras  
 
-[Back to top](#devops-interview-questions)
+[Back to top](#devops-questions)
 
 ---
 
@@ -2059,7 +2059,7 @@ stable version if the new ment foils.
 Works with all deployment strategies.  
 
 
-[Back to top](#devops-interview-questions)
+[Back to top](#devops-questions)
 
 ---
 
@@ -2175,7 +2175,7 @@ o Rollback to previous stable version © Sd up lets for crea sss © HF Sack (ag)
 - Comruncate with team and user ® Autoreote recovery where possible © Jeger (Distrputen racing)  
 about the stotus ® follow post irsucent review process ® PogerDuty (Alerting)  
 
-[Back to top](#devops-interview-questions)
+[Back to top](#devops-questions)
 
 ---
 
@@ -2377,7 +2377,7 @@ tana : © Helm Chars - hos Harnfictbub
 
 Ab Formers Mam Hi. ub cure pers  
 
-[Back to top](#devops-interview-questions)
+[Back to top](#devops-questions)
 
 ---
 
@@ -2401,7 +2401,7 @@ Poge 1
 
 Hops wirsnirg how glare bose nl  
 Improves debugarng wid decision making skulls.  
-Prepares you for production incidents and. interviews  
+Prepares you for production incidents  
 
 Buisds confidence to handle comptes sues  
 dseful for SRE Devlps and clo res  
@@ -2521,7 +2521,7 @@ Keep a cheatsnerd Fr quck resin
 n [3 Be ready to +sian 11 npr warts  
 Oto soma war intest 200s ant res  
 
-Getlit ); (FY Common Interview Questions  
+Getlit ); (FY Common  Questions  
 Ans: 1 tow & gu Srabirsiost a odcion se”  
 
 2 Wha 4p 0 gu. lw wer cic  
@@ -2541,7 +2541,7 @@ Ans: 1 tow & gu Srabirsiost a odcion se”
 12 dow & go rar T oven RGAE  
 
 
-[Back to top](#devops-interview-questions)
+[Back to top](#devops-questions)
 
 ---
 
