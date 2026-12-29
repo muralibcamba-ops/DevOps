@@ -546,7 +546,7 @@ Position : Senior DevOps Engineer
 19. What’s the difference between mutable and immutable infrastructure?
 20. Your service goes down at 2 AM. How do you approach troubleshooting?
 
-𝐊𝐮𝐛𝐞𝐫𝐧𝐞𝐭𝐞𝐬 Real-world scenarios that separate good engineers from great ones:
+# 𝐊𝐮𝐛𝐞𝐫𝐧𝐞𝐭𝐞𝐬 Real-world scenarios that separate good engineers from great ones:
 1. Your pod is stuck in CrashLoopBackOff. How do you debug and fix it?
 2. How do you perform zero-downtime deployments in Kubernetes?
 3. Your service is not accessible externally - where do you start troubleshooting?
