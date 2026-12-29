@@ -24,7 +24,7 @@
 
 ---
 
-## ROUND 1 - Technical 1
+## ROUND 1
 
 1. Linux load is high, but CPU usage is low. Why?
 2. Pipeline succeeds, but production serves the old build. Debug it.
@@ -32,7 +32,7 @@
 4. Design a secure CI/CD pipeline with automated rollback.
 5. How do you eliminate configuration drift across environments?
 
-## ROUND 2 - Technical 2
+## ROUND 2
 
 1. How do you recover Terraform state after a failed apply?
 2. How do you handle manual production changes without losing Terraform state?
@@ -50,7 +50,7 @@
 5. How do you prevent cascading failures from a failing downstream API?
 6. How do you stop recurring incidents through SRE practices?
 
-## Accenture – DevOps-SRE Engineer Interview Questions
+## Accenture – DevOps-SRE Engineer Questions
 
 1. Tell me about yourself and your DevOps experience.
 2. Explain the CI/CD pipeline used in your current project.
@@ -73,7 +73,7 @@
 19. Have you worked with GitHub or GitLab?
 20. How would you undo a bad Git commit that has already been pushed to the main branch?
 
-## HCLTech – AWS Platform Engineer Interview Questions
+## HCLTech – AWS Platform Engineer Questions
 
 1. Explain Jenkins architecture.
 2. What is the difference between Jenkins Controller and Agents?
@@ -96,7 +96,7 @@
 19. At which level can you apply an SCP: Organizational Unit or AWS account?
 20. What is the difference between an SCP and an IAM policy?
 
-## LTIMindtree – Azure DevOps Engineer | 3–5 years Experience | Interview Questions
+## LTIMindtree – Azure DevOps Engineer
 
 1. Tell me about yourself and your DevOps experience.
 2. Explain your current project architecture.
@@ -119,7 +119,7 @@
 19. Are you comfortable working rotational shifts and supporting maintenance activities?
 20. Explain your current project and the responsibilities you handle.
 
-## Capgemini – DevOps Engineer | 3–5 years Experience | Interview Questions
+## Capgemini – DevOps Engineer
 
 1. How do you combine multiple Git commits into a single commit?
 2. What is a Fast-Forward Merge in Git?
@@ -142,7 +142,7 @@
 19. Write a basic example of a CI/CD pipeline.
 20. What happens when you execute the Docker build command?
 
-## Deloitte – DevOps Engineer |  4–8 years Experience | Interview Questions
+## Deloitte – DevOps Engineer
 
 1. Explain the CI/CD workflow you follow in your current project. How do you define and invoke pipelines in Jenkins?
 2. What are Jenkins Shared Libraries, and how do you write and define them?
@@ -165,7 +165,7 @@
 19. How do you implement zero-downtime deployments?
 20. How would you add approval gates and an auditable release trail to a CI/CD pipeline?
 
-## Wipro | Senior DevOps Engineer | ₹10–16 LPA
+## Wipro | Senior DevOps Engineer
 
 1. Briefly explain your experience, current project, and responsibilities.
 2. An application hosted on AWS EC2 behind a Load Balancer suddenly becomes unavailable. How would you troubleshoot it?
@@ -185,7 +185,7 @@
 16. What is GitOps?
 17. How do you configure subdomains in AWS?
 
-## Infosys | DevOps Engineer | ₹3–11 LPA | November Month
+## Infosys | DevOps Engineer
 
 1. What are your day-to-day activities in your current project?
 2. How do you reduce Docker image size?
