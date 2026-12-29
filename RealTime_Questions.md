@@ -1,11 +1,39 @@
-𝐑𝐎𝐔𝐍𝐃 𝟏 - 𝐓𝐞𝐜𝐡𝐧𝐢𝐜𝐚𝐥 𝟏
+# Real-Time DevOps & SRE Interview Questions
+
+> GitHub-ready edition. Questions are preserved from the supplied document, with standardized Markdown headings, lists, and Unicode typography.
+
+## Contents
+
+- [ROUND 1 - Technical 1](#round-1---technical-1)
+- [ROUND 2 - Technical 2](#round-2---technical-2)
+- [ROUND 3 - Senior-Level Scenarios](#round-3---senior-level-scenarios)
+- [Accenture – DevOps-SRE Engineer Interview Questions](#accenture--devops-sre-engineer-interview-questions)
+- [HCLTech – AWS Platform Engineer Interview Questions](#hcltech--aws-platform-engineer-interview-questions)
+- [LTIMindtree – Azure DevOps Engineer | 3–5 years Experience | Interview Questions](#ltimindtree--azure-devops-engineer--35-years-experience--interview-questions)
+- [Capgemini – DevOps Engineer | 3–5 years Experience | Interview Questions](#capgemini--devops-engineer--35-years-experience--interview-questions)
+- [Deloitte – DevOps Engineer |  4–8 years Experience | Interview Questions](#deloitte--devops-engineer---48-years-experience--interview-questions)
+- [Wipro | Senior DevOps Engineer | ₹10–16 LPA](#wipro--senior-devops-engineer--1016-lpa)
+- [Infosys | DevOps Engineer | ₹3–11 LPA | November Month](#infosys--devops-engineer--311-lpa--november-month)
+- [Deloitte | DevOps Engineer | ₹8–17 LPA | November Month](#deloitte--devops-engineer--817-lpa--november-month)
+- [DevOps - Latest Interview Questions (2026 Trend)](#devops---latest-interview-questions-2026-trend)
+- [HCLTech DevOps Interview Questions](#hcltech-devops-interview-questions)
+- [DevOps Interview Questions — Day 1/30](#devops-interview-questions--day-130)
+- [PwC - Senior DevOps Engineer](#pwc---senior-devops-engineer)
+- [Atlassian - Platform / DevOps Engineer](#atlassian---platform--devops-engineer)
+- [PTC Interview Experience](#ptc-interview-experience)
+
+---
+
+## ROUND 1 - Technical 1
+
 1. Linux load is high, but CPU usage is low. Why?
 2. Pipeline succeeds, but production serves the old build. Debug it.
 3. How do you troubleshoot intermittent DNS and network failures?
 4. Design a secure CI/CD pipeline with automated rollback.
 5. How do you eliminate configuration drift across environments?
 
-𝐑𝐎𝐔𝐍𝐃 𝟐 - 𝐓𝐞𝐜𝐡𝐧𝐢𝐜𝐚𝐥 𝟐
+## ROUND 2 - Technical 2
+
 1. How do you recover Terraform state after a failed apply?
 2. How do you handle manual production changes without losing Terraform state?
 3. Kubernetes Pods are healthy, but p99 latency spikes. Why?
@@ -13,7 +41,8 @@
 5. Design multi-AZ AWS infrastructure with disaster recovery.
 6. AWS costs rise 40% without traffic growth. Find the cause.
 
-𝐑𝐎𝐔𝐍𝐃 𝟑 - 𝐒𝐞𝐧𝐢𝐨𝐫-𝐋𝐞𝐯𝐞𝐥 𝐒𝐜𝐞𝐧𝐚𝐫𝐢𝐨𝐬
+## ROUND 3 - Senior-Level Scenarios
+
 1. Production is down with thousands of alerts. What do you do first?
 2. How do you reduce deployment failures without slowing releases?
 3. Plan a zero-downtime database migration with rollback.
@@ -21,8 +50,7 @@
 5. How do you prevent cascading failures from a failing downstream API?
 6. How do you stop recurring incidents through SRE practices?
 
-
-Accenture – DevOps-SRE Engineer Interview Questions
+## Accenture – DevOps-SRE Engineer Interview Questions
 
 1. Tell me about yourself and your DevOps experience.
 2. Explain the CI/CD pipeline used in your current project.
@@ -45,7 +73,7 @@ Accenture – DevOps-SRE Engineer Interview Questions
 19. Have you worked with GitHub or GitLab?
 20. How would you undo a bad Git commit that has already been pushed to the main branch?
 
-HCLTech – AWS Platform Engineer Interview Questions 
+## HCLTech – AWS Platform Engineer Interview Questions
 
 1. Explain Jenkins architecture.
 2. What is the difference between Jenkins Controller and Agents?
@@ -68,7 +96,7 @@ HCLTech – AWS Platform Engineer Interview Questions
 19. At which level can you apply an SCP: Organizational Unit or AWS account?
 20. What is the difference between an SCP and an IAM policy?
 
-LTIMindtree – Azure DevOps Engineer | 3–5 years Experience | Interview Questions
+## LTIMindtree – Azure DevOps Engineer | 3–5 years Experience | Interview Questions
 
 1. Tell me about yourself and your DevOps experience.
 2. Explain your current project architecture.
@@ -91,7 +119,7 @@ LTIMindtree – Azure DevOps Engineer | 3–5 years Experience | Interview Quest
 19. Are you comfortable working rotational shifts and supporting maintenance activities?
 20. Explain your current project and the responsibilities you handle.
 
-Capgemini – DevOps Engineer | 3–5 years Experience | Interview Questions
+## Capgemini – DevOps Engineer | 3–5 years Experience | Interview Questions
 
 1. How do you combine multiple Git commits into a single commit?
 2. What is a Fast-Forward Merge in Git?
@@ -114,7 +142,7 @@ Capgemini – DevOps Engineer | 3–5 years Experience | Interview Questions
 19. Write a basic example of a CI/CD pipeline.
 20. What happens when you execute the Docker build command?
 
-Deloitte – DevOps Engineer |  4–8 years Experience | Interview Questions
+## Deloitte – DevOps Engineer |  4–8 years Experience | Interview Questions
 
 1. Explain the CI/CD workflow you follow in your current project. How do you define and invoke pipelines in Jenkins?
 2. What are Jenkins Shared Libraries, and how do you write and define them?
@@ -137,8 +165,7 @@ Deloitte – DevOps Engineer |  4–8 years Experience | Interview Questions
 19. How do you implement zero-downtime deployments?
 20. How would you add approval gates and an auditable release trail to a CI/CD pipeline?
 
-Wipro | Senior DevOps Engineer | ₹10–16 LPA
-
+## Wipro | Senior DevOps Engineer | ₹10–16 LPA
 
 1. Briefly explain your experience, current project, and responsibilities.
 2. An application hosted on AWS EC2 behind a Load Balancer suddenly becomes unavailable. How would you troubleshoot it?
@@ -158,7 +185,7 @@ Wipro | Senior DevOps Engineer | ₹10–16 LPA
 16. What is GitOps?
 17. How do you configure subdomains in AWS?
 
-Infosys | DevOps Engineer | ₹3–11 LPA | November Month
+## Infosys | DevOps Engineer | ₹3–11 LPA | November Month
 
 1. What are your day-to-day activities in your current project?
 2. How do you reduce Docker image size?
@@ -181,8 +208,7 @@ Infosys | DevOps Engineer | ₹3–11 LPA | November Month
 19. What alerts have you configured in Grafana?
 20. Do you have experience with Python scripting?
 
-Deloitte | DevOps Engineer | ₹8–17 LPA | November Month
-
+## Deloitte | DevOps Engineer | ₹8–17 LPA | November Month
 
 1. What types of Jenkins pipelines have you worked with?
 2. How do you trigger Jenkins automatically after a Git commit?
@@ -205,47 +231,55 @@ Deloitte | DevOps Engineer | ₹8–17 LPA | November Month
 19. Write a GitLab CI YAML pipeline.
 20. What happens when you create a Pod without specifying a namespace?
 
-DevOps - Latest Interview Questions (2026 Trend)
+## DevOps - Latest Interview Questions (2026 Trend)
+
 Frequently asked questions for 3-5 years of DevOps experience.
 
-➤ Linux & System Administration
-• How do you troubleshoot high CPU or memory usage?
-• Server is reachable but the application isn't. What do you check?
-• How do you troubleshoot disk and network issues?
+### Linux & System Administration
 
-➤ CI/CD
-• Pipeline succeeds but deployment fails. Why?
-• How do you implement zero-downtime deployment?
-• Blue-Green vs Canary deployment?
-• How do you safely roll back a failed release?
+- How do you troubleshoot high CPU or memory usage?
+- Server is reachable but the application isn't. What do you check?
+- How do you troubleshoot disk and network issues?
 
-➤ Docker & Kubernetes
-• Container works locally but fails in production. Why?
-• How do you troubleshoot CrashLoopBackOff?
-• Pods are Running but users get 5xx errors. What do you check?
-• How do you handle a NotReady Kubernetes node?
+### CI/CD
 
-➤ Terraform & Cloud
-• Terraform shows no drift but infrastructure was changed manually. What now?
-• How do you manage Terraform state safely?
-• EC2 is healthy but the application is unreachable. How do you troubleshoot?
-• How do you design highly available infrastructure?
+- Pipeline succeeds but deployment fails. Why?
+- How do you implement zero-downtime deployment?
+- Blue-Green vs Canary deployment?
+- How do you safely roll back a failed release?
 
-➤ Monitoring & Production
-• CPU and memory are normal, but latency increased 10x. What do you check?
-• Thousands of alerts fire at once. How do you find the real problem?
-• Logs look normal but users are reporting failures. What next?
-• How do you perform Root Cause Analysis?
+### Docker & Kubernetes
 
-➤ DevOps Architecture
-• How would you design a highly available CI/CD platform?
-• How would you handle disaster recovery?
-• How would you design centralized monitoring and logging?
+- Container works locally but fails in production. Why?
+- How do you troubleshoot CrashLoopBackOff?
+- Pods are Running but users get 5xx errors. What do you check?
+- How do you handle a NotReady Kubernetes node?
 
-The trend is changing.
+### Terraform & Cloud
+
+- Terraform shows no drift but infrastructure was changed manually. What now?
+- How do you manage Terraform state safely?
+- EC2 is healthy but the application is unreachable. How do you troubleshoot?
+- How do you design highly available infrastructure?
+
+### Monitoring & Production
+
+- CPU and memory are normal, but latency increased 10x. What do you check?
+- Thousands of alerts fire at once. How do you find the real problem?
+- Logs look normal but users are reporting failures. What next?
+- How do you perform Root Cause Analysis?
+
+### DevOps Architecture
+
+- How would you design a highly available CI/CD platform?
+- How would you handle disaster recovery?
+- How would you design centralized monitoring and logging?
+
+### The trend is changing.
+
 DevOps interviews aren't only about:
-❌ “What is Kubernetes?”
-❌ “What is Docker?”
+**❌** “What is Kubernetes?”
+**❌** “What is Docker?”
 
 They're increasingly about:
 “Production is broken. What would you do?”
@@ -253,14 +287,13 @@ They're increasingly about:
 Knowing the tools is expected.
 Knowing how to troubleshoot with them is the real test.
 
-
 1. How does Kubernetes decide which node to schedule a pod on?
 2. What happens internally when you run kubectl apply?
 3. How does Kubernetes service discovery work?
 4. What is the difference between readiness and liveness probes internally?
 5. How does Horizontal Pod Autoscaler (HPA) make scaling decisions?
 6. What happens internally when you run docker run?
-7. How does Docker layer caching work? 
+7. How does Docker layer caching work?
 8. How does Terraform dependency graph (DAG) work internally?
 9. How does Terraform handle state locking and consistency?
 10. What happens internally in a CI/CD pipeline from commit → deploy?
@@ -275,39 +308,41 @@ Knowing how to troubleshoot with them is the real test.
 19. What happens when your system goes down - how do you approach it?
 20. What are the most common production mistakes in DevOps setups?
 
-𝗟𝗜𝗡𝗨𝗫 & 𝗦𝗬𝗦𝗧𝗘𝗠𝗦
+### LINUX & SYSTEMS
+
 1. Server CPU is 30%, but the application is extremely slow. What do you check?
 2. Disk usage reaches 95%. The application starts failing. How do you troubleshoot?
 3. A process keeps getting killed unexpectedly. How do you find out why?
 4. Memory usage keeps increasing over several days. How do you investigate?
 5. A server suddenly becomes unreachable. How do you determine whether it's network, OS, or application related?
 
-𝗖𝗜/𝗖𝗗 & 𝗗𝗘𝗣𝗟𝗢𝗬𝗠𝗘𝗡𝗧
+### CI/CD & DEPLOYMENT
+
 6. Pipeline succeeds, but the new version isn't running in production. What do you check?
 7. Deployment works in staging but fails in production. How do you investigate?
 8. A deployment causes errors only during peak traffic. Rollback fixes it. What do you investigate next?
 9. Your pipeline takes 30 minutes to complete. How would you identify the bottleneck?
 10. A deployment strategy must achieve zero downtime. What approach would you use?
 
-𝗞𝗨𝗕𝗘𝗥𝗡𝗘𝗧𝗘𝗦 & 𝗖𝗢𝗡𝗧𝗔𝗜𝗡𝗘𝗥𝗦
+### KUBERNETES & CONTAINERS
+
 11. Pods are Running, but users are getting 5xx errors. Where do you start?
 12. A Pod repeatedly goes into CrashLoopBackOff. How do you troubleshoot it?
 13. A Kubernetes node becomes NotReady. What do you investigate?
 14. CPU and memory look normal, but application latency suddenly increases. What could be happening?
 15. A container works locally but fails after deployment. How do you find the difference?
 
-𝗖𝗟𝗢𝗨𝗗, 𝗜𝗔𝗖 & 𝗣𝗥𝗢𝗗𝗨𝗖𝗧𝗜𝗢𝗡
+### CLOUD, IAC & PRODUCTION
+
 16. Terraform shows no drift, but someone manually changed infrastructure. How do you investigate?
 17. Infrastructure provisioning succeeds, but the application cannot communicate with another service. What do you check?
 18. Monitoring shows everything healthy, but customers are reporting failures. How do you approach the incident?
 19. An incident generates thousands of alerts at once. How do you identify the primary failure?
 20. Deployments are getting faster, but production incidents are increasing. What would you change?
 
+## HCLTech DevOps Interview Questions
 
-
-HCLTech DevOps Interview Questions
-
-𝐓𝐞𝐜𝐡𝐧𝐢𝐜𝐚𝐥 𝐑𝐨𝐮𝐧𝐝 (𝟒𝟓–𝟔𝟎 𝐦𝐢𝐧𝐬)
+### Technical Round (45–60 mins)
 
 1. CI/CD pipeline design - explain your multi-env setup (Dev/Stage/Prod).
 2. Jenkins pipeline failing randomly - how would you debug it?
@@ -320,49 +355,48 @@ HCLTech DevOps Interview Questions
 9. Centralized monitoring for multi-cluster K8s - your toolchain?
 10. Git branching & release strategy - how do you handle parallel changes?
 
-𝐇𝐑 𝐑𝐨𝐮𝐧𝐝 (𝟏𝟎–𝟏𝟓 𝐦𝐢𝐧𝐬)
-● Production issue resolution example
-● Team collaboration & ownership
-● Global client coordination
-● Career motivation for HCL
+### HR Round (10–15 mins)
+
+- Production issue resolution example
+- Team collaboration & ownership
+- Global client coordination
+- Career motivation for HCL
 Want to prepare with real company-level scenarios?
 
-
-🎤 DevOps Interview Questions — Day 1/30
+## DevOps Interview Questions — Day 1/30
 
 ❓ The question:
 "A Linux server is running at 100% CPU. How do you find out why?"
 
 This one is asked in almost every DevOps interview. The interviewer isn't checking if you know one command. They are checking how you think under pressure.
 
-❌ A weak answer:
+**❌** A weak answer:
 "I would restart the server."
 That hides the problem, loses evidence, and it comes back an hour later.
 
-✅ A strong answer, step by step:
+**✅** A strong answer, step by step:
 
-1️⃣ Confirm it: run top or htop. Check the load average, and whether CPU is user, system or iowait
-2️⃣ Find the process: sort by CPU with top, or run ps aux --sort=-%cpu | head
-3️⃣ Look inside it: check threads with top -H -p <PID>, and open files with lsof -p <PID>
-4️⃣ See what it is doing: strace -p <PID> for system calls, or perf top for hot code paths
-5️⃣ Check the logs: journalctl and the app logs around the time it started
-6️⃣ Correlate: did a deploy, a cron job or a traffic spike happen at that moment?
-7️⃣ Fix, then prevent: roll back or scale out first, then add an alert and a CPU limit
+1. Confirm it: run top or htop. Check the load average, and whether CPU is user, system or iowait
+2. Find the process: sort by CPU with top, or run ps aux --sort=-%cpu | head
+3. Look inside it: check threads with top -H -p `<PID>`, and open files with lsof -p `<PID>`
+4. See what it is doing: strace -p `<PID>` for system calls, or perf top for hot code paths
+5. Check the logs: journalctl and the app logs around the time it started
+6. Correlate: did a deploy, a cron job or a traffic spike happen at that moment?
+7. Fix, then prevent: roll back or scale out first, then add an alert and a CPU limit
 
-💡 Pro tip that impresses interviewers:
+**💡** Pro tip that impresses interviewers:
 High CPU is not always CPU work. If iowait is high, the real problem is a slow disk or network, and more CPU won't help. Say this out loud.
 
-🔁 Likely follow-up:
+**🔁** Likely follow-up:
 "What if the load average is high but CPU usage looks low?"
 Hint: think about processes stuck waiting on disk or locks.
 
-🎯 Key takeaway:
+**🎯** Key takeaway:
 Show a method: confirm, isolate, investigate, fix, prevent. A calm process beats a clever guess.
 
+## PwC - Senior DevOps Engineer
 
-
-PwC - Senior DevOps Engineer
-Experience: 8–12+ Years 
+Experience: 8–12+ Years
 
 1. What is SonarQube and how does it work?
 2. How would you reduce the build time of your pipeline?
@@ -386,47 +420,49 @@ Experience: 8–12+ Years
 20. How will your pipeline be authenticated to your Kubernetes cluster?
 21. Explain Helm which you have done in your project. How and for what did you use Helm?
 
-🚀 Company: #Atlassian
+## Atlassian - Platform / DevOps Engineer
+
 Role: Platform / DevOps Engineer
 Experience Required: 5–9 Years
 Interview Mode: Virtual
 Interview Date: 8 December 2026
 
-🔹 1. Linux + Shell Scripting
-• 1. How do you investigate a p99 latency spike that p50 doesn't show?
-• 2. Write a Bash script to tail logs and alert when an error pattern repeats.
-🔹 2. Containers + Kubernetes
-• 3. How do you debug a pod that passes readiness but drops requests?
-• 4. How does the scheduler place pods and how do you influence it?
-🔹 3. Reliability + SRE
-• 5. Define SLI, SLO and error budget with a SaaS example.
-• 6. How do you prevent a cascading failure?
-• 7. How do you reduce toil through automation?
-🔹 4. GitOps + Delivery
-• 8. How does GitOps keep environments consistent?
-• 9. How do you roll back when live state drifts from Git?
-🔹 5. Cloud + Infrastructure
-• 10. How do you design multi-region HA for a platform product?
-• 11. How do you plan capacity for steady growth?
-🔹 6. Terraform + IaC
-• 12. How do you structure reusable modules across teams?
-• 13. How do you manage state and drift?
-🔹 7. Monitoring + Observability
-• 14. How do you design alerting that pages only on real user impact?
-• 15. How do you use the four golden signals?
-🔹 8. Security + DevSecOps
-• 16. How do you manage secrets and least privilege at scale?
-• 17. How do you shift security left in delivery?
-🔹 9. Scenario
-• 18. A deploy keeps breaking in prod but not staging. How do you find the gap?
-• 19. Write a script to health-check a service and restart it on failure.
-• 20. Walk me through a postmortem: root cause and action items.
+- 1. Linux + Shell Scripting
+- 1. How do you investigate a p99 latency spike that p50 doesn't show?
+- 2. Write a Bash script to tail logs and alert when an error pattern repeats.
+- 2. Containers + Kubernetes
+- 3. How do you debug a pod that passes readiness but drops requests?
+- 4. How does the scheduler place pods and how do you influence it?
+- 3. Reliability + SRE
+- 5. Define SLI, SLO and error budget with a SaaS example.
+- 6. How do you prevent a cascading failure?
+- 7. How do you reduce toil through automation?
+- 4. GitOps + Delivery
+- 8. How does GitOps keep environments consistent?
+- 9. How do you roll back when live state drifts from Git?
+- 5. Cloud + Infrastructure
+- 10. How do you design multi-region HA for a platform product?
+- 11. How do you plan capacity for steady growth?
+- 6. Terraform + IaC
+- 12. How do you structure reusable modules across teams?
+- 13. How do you manage state and drift?
+- 7. Monitoring + Observability
+- 14. How do you design alerting that pages only on real user impact?
+- 15. How do you use the four golden signals?
+- 8. Security + DevSecOps
+- 16. How do you manage secrets and least privilege at scale?
+- 17. How do you shift security left in delivery?
+- 9. Scenario
+- 18. A deploy keeps breaking in prod but not staging. How do you find the gap?
+- 19. Write a script to health-check a service and restart it on failure.
+- 20. Walk me through a postmortem: root cause and action items.
 
+## PTC Interview Experience
 
-PTC Interview Experience
 Position : Senior DevOps Engineer
 
-𝟏𝐬𝐭 𝐑𝐨𝐮𝐧𝐝
+### 1st Round
+
 1. Explain your project architecture and CI/CD pipeline.
 2. What is Docker? Difference between image and container?
 3. What is Kubernetes? Explain its architecture.
@@ -440,7 +476,8 @@ Position : Senior DevOps Engineer
 11. How do you monitor applications in production?
 12. What is DNS and how does it work?
 
-𝟐𝐧𝐝 𝐑𝐨𝐮𝐧𝐝
+### 2nd Round
+
 1. How do you scale an application in Kubernetes?
 2. How do you secure container images in Kubernetes?
 3. What is the role of Amazon CloudFront in an architecture?
@@ -450,6 +487,6 @@ Position : Senior DevOps Engineer
 7. AWS Lambda is failing internally. What are your debugging steps?
 8. CI/CD pipeline is not able to connect to GitLab. What will you check?
 9. Kubernetes is not able to expose a pod. What could be the issue?
-10 .Pods are running but users are getting 503 errors. How do you debug?
+10. Pods are running but users are getting 503 errors. How do you debug?
 11. Terraform apply failed midway - how do you recover safely?
 12. How do you handle secrets securely across multiple environments?
