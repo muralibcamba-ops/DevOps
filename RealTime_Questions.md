@@ -490,3 +490,26 @@ Position : Senior DevOps Engineer
 10. Pods are running but users are getting 503 errors. How do you debug?
 11. Terraform apply failed midway - how do you recover safely?
 12. How do you handle secrets securely across multiple environments?
+
+
+# Infosys – DevOps Engineer Interview Questions
+1. What are your day-to-day activities in your current project?
+2. How do you reduce Docker image size?
+3. What is HPA in Kubernetes, and how do you implement it?
+4. What branching strategy do you follow?
+5. What is Pod Affinity in Kubernetes?
+6. What is your team size?
+7. How many Pods do you manage in your Kubernetes environment?
+8. Explain Kubernetes architecture.
+9. What is a Security Group, and what is its default traffic rule?
+10. Explain a task or tool that you implemented from scratch.
+11. What difficulties have you faced while building Docker images?
+12. Why do we use Terraform?
+13. What Terraform modules have you used?
+14. What Kubernetes-related tasks do you perform in your project?
+15. What tools do you use in your current project?
+16. Give a brief overview of your client project.
+17. How do you set up a Prometheus dashboard?
+18. How is monitoring data collected by Prometheus?
+19. What alerts have you configured in Grafana?
+20. Do you have experience with Python scripting?
