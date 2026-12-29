@@ -20,7 +20,7 @@
 - [DevOps— Day 1/30](#devops-interview-questions--day-130)
 - [PwC - Senior DevOps Engineer](#pwc---senior-devops-engineer)
 - [Atlassian - Platform / DevOps Engineer](#atlassian---platform--devops-engineer)
-- [PTC Interview Experience](#ptc-interview-experience)
+- [PTC Experience](#ptc-interview-experience)
 
 ---
 
