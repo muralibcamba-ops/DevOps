@@ -558,3 +558,33 @@ Position : Senior DevOps Engineer
 8. How do you handle database credentials rotation in Kubernetes?
 9. What’s your strategy for backup and restore in a cluster?
 10. How do you implement auto-scaling when traffic fluctuates heavily?
+
+# Qualcomm – AWS DevOps Engineer
+1. How much do you rate yourself in AWS out of 10?
+2. What is the difference between Security Group vs NACL?
+3. What is the difference between Connection Refused vs Connection Timed Out?
+4. What are the different scaling policies?
+5. What type of Load Balancer are you using in your project?
+6. What is the maximum size that we can store in an S3 bucket?
+7. What is the VPC architecture that you are using in the project?
+8. What is the difference between VPC Peering vs Transit Gateway? When do you use them?
+9. A user has EC2 Full Access. He is not able to log in to EC2. What do you check?
+10. What are the different EBS volume types that you are using in your project?
+11. What instance type are you using in the project?
+12. What is a DB subnet group?
+13. What is the database backup strategy that you are following in the project?
+14. An EBS volume is not encrypted. How do you encrypt it?
+15. Different between CMD vs ENTRYPOINT.
+16. Docker restart policies.
+17. Bridge network vs Host network.
+18. Difference between count vs for_each.
+19. Difference between modules vs workspaces.
+20. Are you going to write the modules from scratch?
+21. What is the VPC CIDR that you are using in the project?
+22. What is the difference between sudo su vs sudo su -?
+23. Linux server is down. What do you check?
+24. Where do you store your Docker images?
+25. What are lifecycle rules in Terraform?
+26. I have an EC2 instance that I created through Terraform. I enabled termination protection for the EC2 instance. If I delete the instance using terraform destroy, what will happen?
+27. Where do you store the state file?
+28. What happens if someone deletes the object that contains the state file?
