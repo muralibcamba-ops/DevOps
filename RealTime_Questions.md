@@ -208,7 +208,7 @@
 19. What alerts have you configured in Grafana?
 20. Do you have experience with Python scripting?
 
-## Deloitte | DevOps Engineer | ₹8–17 LPA | November Month
+## Deloitte | DevOps Engineer
 
 1. What types of Jenkins pipelines have you worked with?
 2. How do you trigger Jenkins automatically after a Git commit?
@@ -340,7 +340,7 @@ Knowing how to troubleshoot with them is the real test.
 19. An incident generates thousands of alerts at once. How do you identify the primary failure?
 20. Deployments are getting faster, but production incidents are increasing. What would you change?
 
-## HCLTech DevOps Interview Questions
+## HCLTech DevOps 
 
 ### Technical Round (45–60 mins)
 
@@ -363,7 +363,7 @@ Knowing how to troubleshoot with them is the real test.
 - Career motivation for HCL
 Want to prepare with real company-level scenarios?
 
-## DevOps Interview Questions — Day 1/30
+## DevOps Questions — Day 1/30
 
 ❓ The question:
 "A Linux server is running at 100% CPU. How do you find out why?"
@@ -457,7 +457,7 @@ Interview Date: 8 December 2026
 - 19. Write a script to health-check a service and restart it on failure.
 - 20. Walk me through a postmortem: root cause and action items.
 
-## PTC Interview Experience
+## PTC Experience
 
 Position : Senior DevOps Engineer
 
