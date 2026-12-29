@@ -1,30 +1,37 @@
 # Real-Time DevOps & SRE Interview Questions
 
-> GitHub-ready edition. Questions are preserved from the supplied document, with standardized Markdown headings, lists, and Unicode typography.
+> Interview questions and scenarios, formatted for GitHub. Original question wording, order, repeated entries, and technical details are retained.
 
-## Contents
+## Table of Contents
 
-- [ROUND 1 - Technical 1](#round-1---technical-1)
-- [ROUND 2 - Technical 2](#round-2---technical-2)
-- [ROUND 3 - Senior-Level Scenarios](#round-3---senior-level-scenarios)
-- [Accenture – DevOps-SRE Engineer](#accenture--devops-sre-engineer-interview-questions)
-- [HCLTech – AWS Platform Engineer](#hcltech--aws-platform-engineer-interview-questions)
-- [LTIMindtree – Azure DevOps Engineer](#ltimindtree--azure-devops-engineer--35-years-experience--interview-questions)
-- [Capgemini – DevOps Engineer](#capgemini--devops-engineer--35-years-experience--interview-questions)
-- [Deloitte – DevOps Engineer](#deloitte--devops-engineer---48-years-experience--interview-questions)
-- [Wipro | Senior DevOps Engineer](#wipro--senior-devops-engineer--1016-lpa)
-- [Infosys | DevOps Engineer](#infosys--devops-engineer--311-lpa--november-month)
-- [Deloitte | DevOps Engineer](#deloitte--devops-engineer--817-lpa--november-month)
-- [DevOps 2026](#devops---latest-interview-questions-2026-trend)
-- [HCLTech DevOps](#hcltech-devops-interview-questions)
-- [DevOps— Day 1/30](#devops-interview-questions--day-130)
-- [PwC - Senior DevOps Engineer](#pwc---senior-devops-engineer)
-- [Atlassian - Platform / DevOps Engineer](#atlassian---platform--devops-engineer)
-- [PTC Experience](#ptc-interview-experience)
-- [RealTime Questoins] (https://github.com/muralibcamba-ops/DevOps/blob/main/RealTime_Questions.md#infosys--devops-engineer-1)
+1. [ROUND 1](#section-1)
+2. [ROUND 2](#section-2)
+3. [ROUND 3 - Senior-Level Scenarios](#section-3)
+4. [Accenture – DevOps-SRE Engineer Questions](#section-4)
+5. [HCLTech – AWS Platform Engineer Questions](#section-5)
+6. [LTIMindtree – Azure DevOps Engineer](#section-6)
+7. [Capgemini – DevOps Engineer](#section-7)
+8. [Deloitte – DevOps Engineer](#section-8)
+9. [Wipro | Senior DevOps Engineer](#section-9)
+10. [Infosys | DevOps Engineer](#section-10)
+11. [Deloitte | DevOps Engineer](#section-11)
+12. [DevOps - Latest Interview Questions (2026 Trend)](#section-12)
+13. [HCLTech DevOps](#section-13)
+14. [DevOps Questions — Day 1/30](#section-14)
+15. [PwC - Senior DevOps Engineer](#section-15)
+16. [Atlassian - Platform / DevOps Engineer](#section-16)
+17. [PTC Experience](#section-17)
+18. [Infosys – DevOps Engineer](#section-18)
+19. [Oxcytech – DevOps Engineer](#section-19)
+20. [General Questions](#section-20)
+21. [Kubernetes Real-world scenarios that separate good engineers from great ones:](#section-21)
+22. [Qualcomm – AWS DevOps Engineer](#section-22)
+
+**Original reference:** [RealTime Questions](https://github.com/muralibcamba-ops/DevOps/blob/main/RealTime_Questions.md#infosys--devops-engineer-1)
 
 ---
 
+<a id="section-1"></a>
 ## ROUND 1
 
 1. Linux load is high, but CPU usage is low. Why?
@@ -33,6 +40,7 @@
 4. Design a secure CI/CD pipeline with automated rollback.
 5. How do you eliminate configuration drift across environments?
 
+<a id="section-2"></a>
 ## ROUND 2
 
 1. How do you recover Terraform state after a failed apply?
@@ -42,6 +50,7 @@
 5. Design multi-AZ AWS infrastructure with disaster recovery.
 6. AWS costs rise 40% without traffic growth. Find the cause.
 
+<a id="section-3"></a>
 ## ROUND 3 - Senior-Level Scenarios
 
 1. Production is down with thousands of alerts. What do you do first?
@@ -51,6 +60,7 @@
 5. How do you prevent cascading failures from a failing downstream API?
 6. How do you stop recurring incidents through SRE practices?
 
+<a id="section-4"></a>
 ## Accenture – DevOps-SRE Engineer Questions
 
 1. Tell me about yourself and your DevOps experience.
@@ -74,6 +84,7 @@
 19. Have you worked with GitHub or GitLab?
 20. How would you undo a bad Git commit that has already been pushed to the main branch?
 
+<a id="section-5"></a>
 ## HCLTech – AWS Platform Engineer Questions
 
 1. Explain Jenkins architecture.
@@ -97,6 +108,7 @@
 19. At which level can you apply an SCP: Organizational Unit or AWS account?
 20. What is the difference between an SCP and an IAM policy?
 
+<a id="section-6"></a>
 ## LTIMindtree – Azure DevOps Engineer
 
 1. Tell me about yourself and your DevOps experience.
@@ -120,6 +132,7 @@
 19. Are you comfortable working rotational shifts and supporting maintenance activities?
 20. Explain your current project and the responsibilities you handle.
 
+<a id="section-7"></a>
 ## Capgemini – DevOps Engineer
 
 1. How do you combine multiple Git commits into a single commit?
@@ -143,6 +156,7 @@
 19. Write a basic example of a CI/CD pipeline.
 20. What happens when you execute the Docker build command?
 
+<a id="section-8"></a>
 ## Deloitte – DevOps Engineer
 
 1. Explain the CI/CD workflow you follow in your current project. How do you define and invoke pipelines in Jenkins?
@@ -166,6 +180,7 @@
 19. How do you implement zero-downtime deployments?
 20. How would you add approval gates and an auditable release trail to a CI/CD pipeline?
 
+<a id="section-9"></a>
 ## Wipro | Senior DevOps Engineer
 
 1. Briefly explain your experience, current project, and responsibilities.
@@ -186,6 +201,7 @@
 16. What is GitOps?
 17. How do you configure subdomains in AWS?
 
+<a id="section-10"></a>
 ## Infosys | DevOps Engineer
 
 1. What are your day-to-day activities in your current project?
@@ -209,6 +225,7 @@
 19. What alerts have you configured in Grafana?
 20. Do you have experience with Python scripting?
 
+<a id="section-11"></a>
 ## Deloitte | DevOps Engineer
 
 1. What types of Jenkins pipelines have you worked with?
@@ -232,6 +249,7 @@
 19. Write a GitLab CI YAML pipeline.
 20. What happens when you create a Pod without specifying a namespace?
 
+<a id="section-12"></a>
 ## DevOps - Latest Interview Questions (2026 Trend)
 
 Frequently asked questions for 3-5 years of DevOps experience.
@@ -341,7 +359,8 @@ Knowing how to troubleshoot with them is the real test.
 19. An incident generates thousands of alerts at once. How do you identify the primary failure?
 20. Deployments are getting faster, but production incidents are increasing. What would you change?
 
-## HCLTech DevOps 
+<a id="section-13"></a>
+## HCLTech DevOps
 
 ### Technical Round (45–60 mins)
 
@@ -364,6 +383,7 @@ Knowing how to troubleshoot with them is the real test.
 - Career motivation for HCL
 Want to prepare with real company-level scenarios?
 
+<a id="section-14"></a>
 ## DevOps Questions — Day 1/30
 
 ❓ The question:
@@ -395,6 +415,7 @@ Hint: think about processes stuck waiting on disk or locks.
 **🎯** Key takeaway:
 Show a method: confirm, isolate, investigate, fix, prevent. A calm process beats a clever guess.
 
+<a id="section-15"></a>
 ## PwC - Senior DevOps Engineer
 
 Experience: 8–12+ Years
@@ -421,6 +442,7 @@ Experience: 8–12+ Years
 20. How will your pipeline be authenticated to your Kubernetes cluster?
 21. Explain Helm which you have done in your project. How and for what did you use Helm?
 
+<a id="section-16"></a>
 ## Atlassian - Platform / DevOps Engineer
 
 Role: Platform / DevOps Engineer
@@ -458,6 +480,7 @@ Interview Date: 8 December 2026
 - 19. Write a script to health-check a service and restart it on failure.
 - 20. Walk me through a postmortem: root cause and action items.
 
+<a id="section-17"></a>
 ## PTC Experience
 
 Position : Senior DevOps Engineer
@@ -492,8 +515,9 @@ Position : Senior DevOps Engineer
 11. Terraform apply failed midway - how do you recover safely?
 12. How do you handle secrets securely across multiple environments?
 
+<a id="section-18"></a>
+## Infosys – DevOps Engineer
 
-# Infosys – DevOps Engineer 
 1. What are your day-to-day activities in your current project?
 2. How do you reduce Docker image size?
 3. What is HPA in Kubernetes, and how do you implement it?
@@ -515,7 +539,9 @@ Position : Senior DevOps Engineer
 19. What alerts have you configured in Grafana?
 20. Do you have experience with Python scripting?
 
-# Oxcytech – DevOps Engineer 
+<a id="section-19"></a>
+## Oxcytech – DevOps Engineer
+
 1. What happens when two engineers execute `terraform apply` simultaneously?
 2. How do you troubleshoot unexpected resource deletions or creations during concurrent Terraform execution?
 3. Your Docker images are 2–3 GB, builds are slow, and images have security vulnerabilities. How would you optimize them?
@@ -525,7 +551,9 @@ Position : Senior DevOps Engineer
 7. Your AWS bill suddenly increases from ₹2 lakh to ₹5 lakh. How would you investigate?
 8. Jenkins pipeline and deployment are successful, but the application is broken. How would you identify the root cause?
 
-# General Questions
+<a id="section-20"></a>
+## General Questions
+
 1. Explain how CI/CD works end-to-end in a production environment.
 2. Difference between Blue-Green and Canary deployments - when do you use each?
 3. How does Kubernetes schedule a Pod? Walk me through the control-plane process.
@@ -547,7 +575,9 @@ Position : Senior DevOps Engineer
 19. What’s the difference between mutable and immutable infrastructure?
 20. Your service goes down at 2 AM. How do you approach troubleshooting?
 
-# 𝐊𝐮𝐛𝐞𝐫𝐧𝐞𝐭𝐞𝐬 Real-world scenarios that separate good engineers from great ones:
+<a id="section-21"></a>
+## Kubernetes Real-world scenarios that separate good engineers from great ones:
+
 1. Your pod is stuck in CrashLoopBackOff. How do you debug and fix it?
 2. How do you perform zero-downtime deployments in Kubernetes?
 3. Your service is not accessible externally - where do you start troubleshooting?
@@ -559,7 +589,9 @@ Position : Senior DevOps Engineer
 9. What’s your strategy for backup and restore in a cluster?
 10. How do you implement auto-scaling when traffic fluctuates heavily?
 
-# Qualcomm – AWS DevOps Engineer
+<a id="section-22"></a>
+## Qualcomm – AWS DevOps Engineer
+
 1. How much do you rate yourself in AWS out of 10?
 2. What is the difference between Security Group vs NACL?
 3. What is the difference between Connection Refused vs Connection Timed Out?
